@@ -36,7 +36,7 @@ Future fetchReserveTextbookInfoZF({
       "nd": nd,
       "queryModel.showCount": "100", // 每页最多条数
       "queryModel.currentPage": "1",
-      "queryModel.sortName": "xnmmc,xqmmc,kcmc,jcmc+",
+      "queryModel.sortName": "xnmmc,xqmmc,kcmc,jcmc ",
       "queryModel.sortOrder": "asc",
       "time": "0" // 查询次数
     };

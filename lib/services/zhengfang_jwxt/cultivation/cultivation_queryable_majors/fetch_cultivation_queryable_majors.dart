@@ -32,7 +32,7 @@ Future fetchCultivationQueryableMajorsZF({
     "nd": nd,
     "queryModel.showCount": "1000", // 每页最多条数
     "queryModel.currentPage": "1",
-    "queryModel.sortName": "zymc+",
+    "queryModel.sortName": "zymc ",
     "queryModel.sortOrder": "asc",
     "time": "0" // 查询次数
   };

@@ -178,7 +178,7 @@ class FreeClassroomRequestDataZF {
     required this.nd,
     this.queryModelShowCount = "9999",
     this.queryModelCurrentPage = "1",
-    this.queryModelSortName = "cdmc+",
+    this.queryModelSortName = "cdmc ",
     this.queryModelSortOrder = "asc",
     this.time = "0",
   });
